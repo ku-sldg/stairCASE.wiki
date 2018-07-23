@@ -17,4 +17,4 @@ Configure the project by typing `make arm_simple_defconfig`. This configures for
 
 Finally, build the project by typing `make`. The resulting image will be placed in the "image" directory.
 
-Refer to the [Deploying to the ODROID-XU4](https://github.com/ku-sldg/stairCASE/wiki/Deploying-to-the-ODROID-XU4) page for instructions on how to run this image on the Odroid.
+Refer to the [Deploying to the ODROID-XU4](./Deploying-to-the-ODROID-XU4) page for instructions on how to run this image on the Odroid.
