@@ -8,9 +8,9 @@ Dependencies for building sel4 and associated projects are described here: https
 
 ## External Projects
 
-* [sel4test](https://github.com/ku-sldg/stairCASE/wiki/sel4test)
-* [CAmkES Example Application](https://github.com/ku-sldg/stairCASE/wiki/CAmkES-Example-Application)
+* [sel4test](./sel4test)
+* [CAmkES Example Application](./CAmkES-Example-Application)
 
 ## ODROID-XU4
 
-* [Deploying to the ODROID-XU4](https://github.com/ku-sldg/stairCASE/wiki/Deploying-to-the-ODROID-XU4)
+* [Deploying to the ODROID-XU4](./Deploying-to-the-ODROID-XU4)
