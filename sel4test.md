@@ -25,4 +25,4 @@ If for some reason you need to configure options other than the platform and arc
 
 Finally, build the project by typing `ninja`. The resulting image will be placed in the image folder within your build directory.
 
-Refer to the [Deploying to the ODROID-XU4](https://github.com/ku-sldg/stairCASE/wiki/Deploying-to-the-ODROID-XU4) page for instructions on how to run this image on the Odroid.
+Refer to the [Deploying to the ODROID-XU4](./Deploying-to-the-ODROID-XU4) page for instructions on how to run this image on the Odroid.
