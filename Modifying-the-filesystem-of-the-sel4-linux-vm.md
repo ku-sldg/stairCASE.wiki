@@ -70,3 +70,5 @@
 > and there are no apparent errors,  
 > but the login prompt never appears.  
 >> so now I'm a bit lost.
+
+> There must be some arcane method for modifying the filesystem, which is obscured from the user.
