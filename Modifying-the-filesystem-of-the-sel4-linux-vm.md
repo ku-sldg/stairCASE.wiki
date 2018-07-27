@@ -1,6 +1,6 @@
 # linux under sel4
-> a vm running sel4, running a vm running linux with pretty much just a busybox.
-> see [here](https://docs.sel4.systems/CAmkESVM.html#getting-the-initrd-image) for partial instruction.
+> a vm running sel4, running a vm running linux with pretty much just a busybox.  
+> see [here](https://docs.sel4.systems/CAmkESVM.html#getting-the-initrd-image) for partial instruction.  
 
 ## state of the union
 > That is, what functionality do we have?
