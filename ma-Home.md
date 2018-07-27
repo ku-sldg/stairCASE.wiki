@@ -8,7 +8,7 @@
 			* User space AM
 			* UxAS
 	* AM VM on seL4 _or_ as CAmkES component
-* seL4 Integrity Measurer (seL4IM) 
+* seL4 Integrity Measurer (seL4IM)
 
 ## Places
 * Mission Board - Appraisal only.  Makes requests of ground station AMs
@@ -31,3 +31,6 @@
 * Two kinds of attestation requests
 	* Shallow attestation requests invoke UVP AM to measure the application and local platform
 	* Deep attestation requests invoke UVP AM to make requests of Platform AM and seL4IM
+
+
+	![Architecture](./architecture.pdf)
