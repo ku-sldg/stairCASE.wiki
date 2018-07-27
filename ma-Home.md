@@ -33,4 +33,4 @@
 	* Deep attestation requests invoke UVP AM to make requests of Platform AM and seL4IM
 
 
-	![Architecture](./architecture.pdf)
+	[Architecture](./architecture.pdf)
