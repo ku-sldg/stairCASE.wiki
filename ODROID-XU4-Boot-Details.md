@@ -1,7 +1,7 @@
 The ODROID-XU4 boot sequence is detailed [here](https://wiki.odroid.com/odroid-xu4/software/partition_table#boot_sequence). More information can be found if you really dig through the forums. Here are each of the pieces, provided in order of execution and position on the boot medium:
 
 ## bl1.bin
-Also referred to as fwbl1, this is the first-stage bootloader. It is provided by Samsung as is, so we don't have many details. It is signed by Samsung.
+Also referred to as fwbl1, this is the first-stage bootloader. It is provided by Samsung as is, so we don't have many details. It is signed by Samsung, and encrypted. They really don't want you reverse engineering this :laughing:.
 
 ## bl2.bin
 
