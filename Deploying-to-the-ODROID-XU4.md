@@ -24,7 +24,7 @@ Since U-boot now launches our application automatically, the serial connection i
 
 ## Building U-boot
 
-While prebuilt binaries are provided in the ODROID-XU4 fork of U-boot, you may want to build your own, either because you are making changes, or you just want to be confident that the binaries you use are indeed a reflection of the public source code. If the latter is your motivation, note that we cannot actually compile every bit we flash to the sd card. The firmware files bl1.bin (first stage bootloader), bl2.bin (second stage bootloader), and tzsw.bin (something with TrustZone) are provided only as binaries (I think some people have managed to make modifications to bl2.bin, but it will have to be signed by the ODROID people for it to actually run). We do, however, have full control over U-boot itself.
+While prebuilt binaries are provided in the ODROID-XU4 fork of U-boot, you may want to build your own, either because you are making changes, or you just want to be confident that the binaries you use are indeed a reflection of the public source code. If the latter is your motivation, note that we cannot actually compile every bit we flash to the sd card. Specifically, b1.bin and and tzsw.bin are provided as precompiled blobs. For more info on that, see [ODROID-XU4 Boot Details](./ODROID-XU4-Boot-Details)
 
 First, configure the project for our board. From the top level of the U-boot directory, type `make odroid-xu4_defconfig`.
 
