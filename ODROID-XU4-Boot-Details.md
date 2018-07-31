@@ -5,7 +5,7 @@ Also referred to as fwbl1, this is the first-stage bootloader. It is provided by
 
 ## bl2.bin
 
-This is the second-stage bootloader, aka the secondary program loader (SPL). This is actually part of U-boot and can be extracted from your own personally compiled `u-boot.bin` using the `mkexynosspl` tool in the tools directory. However, it must be signed by the ODROID people (requests can be made on [the ODROID forum](https://forum.odroid.com/viewtopic.php?f=98&t=6147)) for the board to actually run it, so if you aren't making changes it would be much easier to just use the provided blob.
+This is the second-stage bootloader, aka the secondary program loader (SPL) or the MMC Loader (MLO). This is actually part of U-boot and can be extracted from your own personally compiled `u-boot.bin` using the `mkexynosspl` tool in the tools directory. However, it must be signed by the ODROID people (requests can be made on [the ODROID forum](https://forum.odroid.com/viewtopic.php?f=98&t=6147)) for the board to actually run it, so if you aren't making changes it would be much easier to just use the provided blob.
 
 ## u-boot.bin
 
