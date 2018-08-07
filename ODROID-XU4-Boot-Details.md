@@ -1,4 +1,6 @@
-The ODROID-XU4 boot sequence is detailed [here](https://wiki.odroid.com/odroid-xu4/software/partition_table#boot_sequence). More information can be found if you really dig through the forums. Here are each of the pieces, provided in order of execution and position on the boot medium:
+The ODROID-XU4 boot sequence is detailed [here](https://wiki.odroid.com/odroid-xu4/software/partition_table#boot_sequence), and more information can be found sprinkled across the ODROID forum. There are actually multiple different bootloaders floating around. ODROID have always had their official fork, but some community members have made modifications to serve specific needs needs. Most of these had to do with booting your image in ARM HYP mode. However, we shouldn't need to use anything other than the mainline XU4 bootloader, as it seems this version can boot into HYP mode as is (both linux and sel4 agree they boot in hyp mode). If for some reason you do need to use a modified bootloader, note that any of the XU3 bootloaders should work on the XU4.
+
+Regardless of which version of the bootloader you use, they will all be comprised of the following blobs, listed here in order of execution and position on the boot medium:
 
 ## bl1.bin
 Also referred to as fwbl1, this is the first-stage bootloader. It is provided by Samsung as is, so we don't have many details. It is signed by Samsung, and encrypted. They really don't want you reverse engineering this :laughing:.
