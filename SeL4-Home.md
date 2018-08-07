@@ -14,3 +14,4 @@ Dependencies for building sel4 and associated projects are described here: https
 ## ODROID-XU4
 
 * [Deploying to the ODROID-XU4](./Deploying-to-the-ODROID-XU4)
+* [ODROID-XU4 Boot Details](./ODROID-XU4-Boot-Details)
