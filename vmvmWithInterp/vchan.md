@@ -1,9 +1,10 @@
 # vchan
+## what is
 > stands for like virtual channel i guess  
 > please observe the file  
 >> `.../vm/components/Init/src/vchan_init.c`  
 
-# functions
+## functions
 > we got stuff like  
 
 > - data_to_guest  
@@ -35,3 +36,12 @@
 >> Okay, so now what?
 
 > now we gotta try out these functions, i spose, but frankly it looks like a headache
+
+## thoughts
+> At first, I'd been thinking about using a dataport to do this job, as had been covered briefly in some of the camkes tutorials. But now that I see this vchan stuff, I'm not sure if the dataport is the right tool for the job. Maybe we even have to use both.  
+>> a dataport connection between components... to a vchan connection from a component to its vm?  
+>> is that what this should look like?
+
+>> C1 -> ( C2 -> VM )
+
+> hm
