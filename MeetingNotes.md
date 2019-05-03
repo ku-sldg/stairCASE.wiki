@@ -3,7 +3,7 @@
 - Adam, Ed, Josiah, Tj, Perry
 ### Agenda
 - [x] Debrief HCSS
-- [ ] Discuss Attestation Monad Design
+- [x] Discuss Attestation Monad Design
 ### Notes
 * Debriefed HCSS
 * Much discussion of the attestation monad design
