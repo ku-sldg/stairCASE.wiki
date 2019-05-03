@@ -29,7 +29,7 @@ I forgot to specify `t` making the discussion much more complicated than it need
 
 ```
 do { e <- goldenEv ;
-	   n <- genNonce ;
+     n <- genNonce ;
      [(e',n’)]p <- @p[n](t);
      if n=n’ and e==e' then return True else Nothing }
 ```
