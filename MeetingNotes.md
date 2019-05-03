@@ -1,3 +1,47 @@
+## GS Architecture Meeting Notes - 03 May 2019 - 9:30 AM
+### Participants
+- Adam, Ed, Josiah, Tj, Perry
+### Agenda
+- [x] Debrief HCSS
+- [ ] Discuss Attestation Monad Design
+### Notes
+* Debriefed HCSS
+* Much discussion of the attestation monad design
+#### Variable Examples
+
+I forgot to specify `t` making the discussion much more complicated than it needed to be.  Updated to change that and explicitly specify golden evidence:
+
+```
+do { e <- goldenEv ;
+	   n <- genNonce ;
+     [(e',n’)]p <- @p[n](t);
+     if n=n’ and e==e' then return True else Nothing }
+```
+where
+```
+t = (n | usm) -> SIG
+```
+
+1. Determine golden evidence and store in `e`
+2. Generate a nonce and store in `n`
+3. Evaluate term `t` at `p` with initial evidence `n`
+4. Match generated evidence with `[(e,n’)]p`
+	1. `e` is bound to evidence
+	2. `n’` is bound to the returned nonce
+	3. `[...]p` is notation that checks the signature of `...` against `p` and causes the match to fail if sig check failes ::the same trick could be applied to decryption without failure::
+	4. `return` calculates the value of conjuncting nonce and evidence check returning success (`Just`) or failure (`Nothing`).
+
+We will assume that base evidence (including nonces) are bit string values.
+
+* Given `[(n||e)]p` can we generate a Copland phrase and appraisal function?
+* What intermediate forms are required to get from evidence description to protocol and appraisal function?
+* What policies constrain the protocol?
+* What constraint information is needed to produce a protocol?
+
+### Actions
+***
+
+
 ## GS Architecture Meeting Notes - 26 April 2019 - 9:30 AM
 ### Participants
 * Ed, Adam, Tj, Michael, Grant
