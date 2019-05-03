@@ -7,7 +7,23 @@
 ### Notes
 * Debriefed HCSS
 * Much discussion of the attestation monad design
-#### Variable Examples
+	* Fencing Copland terms at runtime.  Semantics of Compland remains untouched
+	* Variables may appear in terms, but must be instantiated prior to runtime.  The executed protocol must fit the Copland standard
+	* Variables are defined in the Monad
+	* We need an appraisal language that minimally:
+		* Checks signatures
+		* Decomposes evidence packages (pattern matching maybe)
+		* Compares nonces and evidence
+		* Holds values (monad binding)
+* Synthesis from evidence description and policy to attestation monad
+	* Given `[(n||e)]p` can we generate a Copland phrase and appraisal function?
+	* What intermediate forms are required to get from evidence description to protocol and appraisal function?
+	* What policies constrain the protocol?
+	* What constraint information is needed to produce a protocol?
+	* What elements of the attestation monad will be synthesized vs. treated as boilerplate?
+
+
+#### Variable Examples (redux)
 
 I forgot to specify `t` making the discussion much more complicated than it needed to be.  Updated to change that and explicitly specify golden evidence:
 
@@ -33,12 +49,13 @@ t = (n | usm) -> SIG
 
 We will assume that base evidence (including nonces) are bit string values.
 
-* Given `[(n||e)]p` can we generate a Copland phrase and appraisal function?
-* What intermediate forms are required to get from evidence description to protocol and appraisal function?
-* What policies constrain the protocol?
-* What constraint information is needed to produce a protocol?
-
 ### Actions
+- [ ] Lay out tasks for getting to CASE demo
+- [ ] Lay out tasks for getting to synthesis
+- [ ] Reconcile previous two tasks to eliminate redundancy
+- [ ] Write Copland protocols for CASE demo
+- [ ] Write Attestation Monad(s) for CASE demo
+
 ***
 
 
