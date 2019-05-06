@@ -22,9 +22,7 @@
 	* What constraint information is needed to produce a protocol?
 	* What elements of the attestation monad will be synthesized vs. treated as boilerplate?
 
-
 #### Variable Examples (redux)
-
 I forgot to specify `t` making the discussion much more complicated than it needed to be.  Updated to change that and explicitly specify golden evidence:
 
 ```
@@ -55,9 +53,7 @@ We will assume that base evidence (including nonces) are bit string values.
 - [ ] Reconcile previous two tasks to eliminate redundancy
 - [ ] Write Copland protocols for CASE demo
 - [ ] Write Attestation Monad(s) for CASE demo
-
 ***
-
 
 ## GS Architecture Meeting Notes - 26 April 2019 - 9:30 AM
 ### Participants
