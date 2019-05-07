@@ -14,7 +14,7 @@
 
 [Crude Architecture Figure](./architecture.pdf)
 
-[Whiteboard Architecture Image](./gs_architecture_draft_04_26_2019x.JPG)
+[Whiteboard Architecture Image](./gs_architecture_draft_04_26_2019.JPG)
 
 ### Mission board
 
