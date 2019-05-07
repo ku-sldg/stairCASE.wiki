@@ -14,6 +14,8 @@
 
 [Crude Architecture Figure](./architecture.pdf)
 
+[Whiteboard Architecture Image](./gs_architecture_draft_04_26_2019.JPG)
+
 ### Mission board
 
 * Mission AM as dictated by mission board designers
