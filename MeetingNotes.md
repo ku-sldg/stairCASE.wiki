@@ -141,8 +141,8 @@ do { n <- genNonce ;
 Much more going on under the hood here of course.
 
 ### Actions
-- [ ] Write attestation protocols for CASE example
-- [ ] Define what attestation managers do for CASE example
-- [ ] Define places and their properties
-- [ ] Define variables and how they are used
-- [ ] Define appraisal language ::commands, pattern matching, monad::
+- [x] Write attestation protocols for CASE example
+- [x] Define what attestation managers do for CASE example
+- [x] Define places and their properties
+- [x] Define variables and how they are used
+- [x] Define appraisal language ::commands, pattern matching, monad::
